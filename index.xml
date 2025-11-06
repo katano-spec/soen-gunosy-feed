@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:gnf="http://assets.gunosy.com/media/gnf"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:media="http://search.yahoo.com/mrss/">
+
+  <channel>
+    <!-- ▼媒体（サイト）全体の情報 -->
+    <title>SO-EN ONLINE</title>
+    <link>https://soen.tokyo/</link>
+    <language>ja</language>
+    <description>装苑ONLINEの新着記事</description>
+    <copyright>Copyright SO-EN ONLINE</copyright>
+    <lastBuildDate>Thu, 06 Nov 2025 14:00:00 +0900</lastBuildDate>
+    <ttl>15</ttl>
+
+    <!-- 正方形ロゴ（120x120px以上推奨） -->
+    <image>
+      <url>https://soen.tokyo/wp-content/uploads/2021/09/soenonline_logo1.jpeg</url>
+      <title>SO-EN ONLINE</title>
+      <link>https://soen.tokyo/</link>
+    </image>
+
+    <!-- 横長ロゴ（高さ44px固定が望ましい） -->
+    <gnf:wide_image_link>https://soen.tokyo/wp-content/uploads/logo-wide-44.png</gnf:wide_image_link>
+
+    <!-- ▼ここから記事（item）を必要数ぶん繰り返し -->
+    <item>
+      <title>（記事タイトルをここに）</title>
+      <link>https://soen.tokyo/fashion/example-article/</link>
+      <guid isPermaLink="false">soen-12345</guid>
+      <pubDate>Thu, 06 Nov 2025 12:00:00 +0900</pubDate>
+      <gnf:modified>Thu, 06 Nov 2025 13:30:00 +0900</gnf:modified>
+
+      <!-- テキストの要約（HTMLを入れない。120〜180字目安） -->
+      <description><![CDATA[（記事の要約文。HTMLタグは入れず、テキストのみ。）]]></description>
+
+      <!-- 本文の全文（最低限の段落<p>や画像<img>はOK。script/iframeは入れない） -->
+      <content:encoded><![CDATA[
+        <p>（本文の1段落目。相対URLは使わず、https:// で始まる絶対URLにしてください）</p>
+        <p>（2段落目。画像は &lt;img src="https://..." alt="..." /&gt; のように記述）</p>
+      ]]></content:encoded>
+
+      <!-- 代表画像（必ずhttpsの絶対URL。拡張子jpg/png/webpなど） -->
+      <enclosure url="https://soen.tokyo/wp-content/uploads/2025/11/example.jpg" type="image/jpeg" length="0" />
+
+      <!-- 著者名（WordPressの表示名など） -->
+      <dc:creator>SO-EN 編集部</dc:creator>
+
+      <!-- カテゴリ（任意で複数） -->
+      <category>FASHION</category>
+    </item>
+
+    <!-- 2本目の例（必要に応じて増やす）
+    <item>
+      <title>（記事タイトル2）</title>
+      <link>https://soen.tokyo/fashion/example-article-2/</link>
+      <guid isPermaLink="false">soen-12346</guid>
+      <pubDate>Thu, 06 Nov 2025 09:00:00 +0900</pubDate>
+      <gnf:modified>Thu, 06 Nov 2025 10:20:00 +0900</gnf:modified>
+      <description><![CDATA[（要約文2）]]></description>
+      <content:encoded><![CDATA[<p>（本文2）</p>]]></content:encoded>
+      <enclosure url="https://soen.tokyo/wp-content/uploads/2025/11/example2.jpg" type="image/jpeg" length="0" />
+      <dc:creator>SO-EN 編集部</dc:creator>
+      <category>FASHION</category>
+    </item>
+    -->
+
+  </channel>
+</rss>
