@@ -7,38 +7,73 @@
 
   <channel>
     <!-- ▼媒体（サイト）全体の情報 -->
-    <title>SO-EN ONLINE</title>
+    <title>装苑ONLINE</title>
     <link>https://soen.tokyo/</link>
     <language>ja</language>
-    <description>装苑ONLINEの新着記事</description>
-    <copyright>Copyright SO-EN ONLINE</copyright>
+    <description>雑誌『装苑』の公式サイト。ファッションを楽しむヒントや映画、占いなど</description>
+    <copyright>© 2025 Bunka Publishing Bureau / soen online. All Rights Reserved.</copyright>
     <lastBuildDate>Thu, 06 Nov 2025 14:00:00 +0900</lastBuildDate>
-    <ttl>15</ttl>
+    <ttl>60</ttl>
 
     <!-- 正方形ロゴ（120x120px以上推奨） -->
     <image>
-      <url>https://soen.tokyo/wp-content/uploads/2021/09/soenonline_logo1.jpeg</url>
-      <title>SO-EN ONLINE</title>
+      <url>https://soen.tokyo/wp-content/uploads/2025/11/soen-logo-g.jpg</url>
+      <title>装苑ONLINE</title>
       <link>https://soen.tokyo/</link>
     </image>
 
     <!-- 横長ロゴ（高さ44px固定が望ましい） -->
-    <gnf:wide_image_link>https://soen.tokyo/wp-content/uploads/logo-wide-44.png</gnf:wide_image_link>
+    <gnf:wide_image_link>https://soen.tokyo/wp-content/uploads/2025/11/soenonline-logo-g.jpg</gnf:wide_image_link>
 
     <!-- ▼ここから記事（item）を必要数ぶん繰り返し -->
     <item>
-      <title>（記事タイトルをここに）</title>
-      <link>https://soen.tokyo/fashion/example-article/</link>
+      <title><![CDATA[【装苑オンラインの11月の運勢 2025】12星座で占い結果をチェック！]]></title>
+      <link>https://soen.tokyo/fortune/fortone251020/</link>
       <guid isPermaLink="false">soen-12345</guid>
       <pubDate>Thu, 06 Nov 2025 12:00:00 +0900</pubDate>
       <gnf:modified>Thu, 06 Nov 2025 13:30:00 +0900</gnf:modified>
 
       <!-- テキストの要約（HTMLを入れない。120〜180字目安） -->
-      <description><![CDATA[（記事の要約文。HTMLタグは入れず、テキストのみ。）]]></description>
+      <description><![CDATA[装苑オンラインで好評のなまこちゃんによる12星座別月間占い。11月はどんな月になるでしょう……？素敵な一年になるように装苑占いをチェックして、運気アップを狙いましょう！占ってくれるのはなまこちゃん。タロットカード、オラクルカードを使って鑑定し、12星座で結果を出しています。自分の星座はもちろん、家族や友人、大切なパートナーの星座もちょっと覗いてみて。]]></description>
 
       <!-- 本文の全文（最低限の段落<p>や画像<img>はOK。script/iframeは入れない） -->
       <content:encoded><![CDATA[
-        <p>（本文の1段落目。相対URLは使わず、https:// で始まる絶対URLにしてください）</p>
+                <figure>
+                    <img src="https://soen.tokyo/wp-content/uploads/2025/10/uA5bkKyllkMgC7C5OuHW1760952327-1760952336.gif" />
+                    <figcaption>2025 November HOROSCOPE</figcaption>
+                </figure>
+        <p>【本文を読む】<a href="https://soen.tokyo/fortune/fortone251020/"target="_blank">https://soen.tokyo/fortune/fortone251020/</a></p>
+       <p> </p>
+        <p><span style=" font-size: large><strong><u>牡羊座</u></strong>
+           <br>3/21～4/19 生まれ</span></p>
+                <figure>
+                    <img src="https://soen.tokyo/wp-content/uploads/2025/08/%E3%81%8A%E3%81%B2%E3%81%A4%E3%81%98%E5%BA%A7.gif" />
+                    <figcaption>牡羊座</figcaption>
+                </figure>
+        <p>【2025年11月 全体運】</p>
+        <p>“正しさ” を見直して、改めていく時期かもしれません。ここ数年、「正義」について語られることが多くなりましたが、世間的に正しいとされていること、一人ひとりが正しいと思っていることが、多角的に見たら正しくはないということがたくさんあります。おひつじ座さんのなかの正しさにも、思い込みが刷り込まれているかもしれません。正しさが暴走すると、あなたを縛る鎖となり、苦しみになる可能性もあるので、もっとゆるいあり方をあなた自身に許してあげてください。</p>
+        <p> </p>
+        <p>【アドバイス】</p>
+        <p>いまは他者の意見だったり、運命の流れを受け入れていくことを意識してみるとよさそうです。それは、自分でなんとかしようとしすぎるのをやめるということで、もどかしさを感じたとしても、委ねてしまったほうがうまくいくこともあるのではと思います。</p>
+        <p>【本文を読む】<a href="https://soen.tokyo/fortune/aries251022/"target="_blank">牡羊座【11月の運勢 2025】12星座で占い結果をチェック！</a></p>
+        <p> </p>
+
+
+        <p><span style=" font-size: large><strong><u>牡牛座</u></strong>
+           <br>4/20〜5/20 生まれ</span></p>
+                <figure>
+                    <img src="https://soen.tokyo/wp-content/uploads/2025/08/%E3%81%8A%E3%81%86%E3%81%97%E5%BA%A7.gif" />
+                    <figcaption>牡牛座</figcaption>
+                </figure>
+        <p>【2025年11月 全体運】</p>
+        <p>“ほんとうの自分の人生を生きていくフェーズに入る、そんな11月になりそうです。それはおそらく、あなたがわがままし放題、やりたい放題、ということではなくて、おうし座さんのありのままで壮大な愛をだれかに、社会に体現していくこと、それが本来のあなたの強さであり生き様なのではと思います。これまでの生き方からまったくちがう方向に動き出してもいいし、あなたにいま不必要なものとはお別れしても良いし、やさしさを垂れ流す必要もなくて、確固たるあなたの信念をただつらぬいていってください。</p>
+        <p> </p>
+        <p>【アドバイス】</p>
+        <p>過去の延長線で未来を考える必要はなさそうです。ただ、だからと言って、あなたがいままでしてきたことが無駄だったわけではありません。すべてはあなたにとっての学びで、糧になってきているはず。その上で、いまのあなたが選びたい道を選んでいくことが大切です。</p>
+        <p>【本文を読む】<a href="https://soen.tokyo/fortune/taurus251022/"target="_blank">牡牛座【11月の運勢 2025】12星座で占い結果をチェック！</a></p>
+        <p> </p>
+
+
         <p>（2段落目。画像は &lt;img src="https://..." alt="..." /&gt; のように記述）</p>
       ]]></content:encoded>
 
